@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kompetenser – Sara M</title>
+  <meta name="description" content="Översikt över Sara Ms kompetenser inom tandvård, till exempel barntandvård, röntgen och endodonti.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Hoppa till huvudinnehållet</a>
+
+  <header class="site-header">
+    <p class="site-header__logo">Sara M</p>
+
+    <!-- JS: när knappen används ska menyn (target "menu") visas eller döljas.
+         aria-expanded ska växla mellan "true" och "false". -->
+    <button type="button" class="site-header__toggle"
+            aria-controls="main-menu" aria-expanded="false"
+            data-js-action="toggle"
+            data-menu="main">
+      Meny
+    </button>
+
+    <nav class="site-header__nav" id="main-menu" aria-label="Huvudmeny" data-js-target="menu">
+      <ul class="site-header__list">
+        <li class="site-header__item"><a class="site-header__link" href="index.html">Om mig</a></li>
+        <li class="site-header__item"><a class="site-header__link site-header__link--current" href="kompetenser.html" aria-current="page">Kompetenser</a></li>
+        <li class="site-header__item"><a class="site-header__link" href="projekt.html">Projekt</a></li>
+        <li class="site-header__item"><a class="site-header__link" href="utbildning.html">Utbildning och erfarenhet</a></li>
+        <li class="site-header__item"><a class="site-header__link" href="referenser.html">Referenser</a></li>
+        <li class="site-header__item"><a class="site-header__link" href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="skills" id="main-content">
+    <h1 class="skills__title">Kompetenser</h1>
+    <p class="skills__intro">Här är en översikt över det jag kan och hur van jag är vid det.</p>
+
+    <table class="skills__table">
+      <caption class="skills__caption">Sara Ms kompetenser inom tandvård</caption>
+      <thead class="skills__head">
+        <tr class="skills__row">
+          <th class="skills__heading" scope="col">Kompetens</th>
+          <th class="skills__heading" scope="col">Nivå</th>
+          <th class="skills__heading" scope="col">Beskrivning</th>
+        </tr>
+      </thead>
+      <tbody class="skills__body">
+        <tr class="skills__row">
+          <th class="skills__name" scope="row">Allmäntandvård</th>
+          <td class="skills__level">Avancerad</td>
+          <td class="skills__description">Undersökning, fyllningar och förebyggande vård.</td>
+        </tr>
+        <tr class="skills__row">
+          <th class="skills__name" scope="row">Barntandvård</th>
+          <td class="skills__level">Avancerad</td>
+          <td class="skills__description">Trygg behandling och information för barn och unga.</td>
+        </tr>
+        <tr class="skills__row">
+          <th class="skills__name" scope="row">Röntgen och diagnostik</th>
+          <td class="skills__level">God</td>
+          <td class="skills__description">Tolkning av röntgenbilder och diagnostik.</td>
+        </tr>
+        <tr class="skills__row">
+          <th class="skills__name" scope="row">Endodonti</th>
+          <td class="skills__level">God</td>
+          <td class="skills__description">Rotbehandlingar och smärtlindring.</td>
+        </tr>
+        <tr class="skills__row">
+          <th class="skills__name" scope="row">Patientbemötande</th>
+          <td class="skills__level">Avancerad</td>
+          <td class="skills__description">Lyhördhet och tydlig kommunikation med patienter.</td>
+        </tr>
+        <tr class="skills__row">
+          <th class="skills__name" scope="row">Journalsystem</th>
+          <td class="skills__level">God</td>
+          <td class="skills__description">Dokumentation och journalföring i digitala system.</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__text">© 2026 Sara M – Portfolio</p>
+  </footer>
+</body>
+</html>

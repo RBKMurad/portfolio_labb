@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt – Sara M</title>
+  <meta name="description" content="Kontakta Sara M via e-post, LinkedIn eller GitHub, eller skicka ett meddelande via formuläret.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Hoppa till huvudinnehållet</a>
+
+  <header class="site-header">
+    <p class="site-header__logo">Sara M</p>
+
+    <!-- JS: när knappen används ska menyn (target "menu") visas eller döljas.
+         aria-expanded ska växla mellan "true" och "false". -->
+    <button type="button" class="site-header__toggle"
+            aria-controls="main-menu" aria-expanded="false"
+            data-js-action="toggle"
+            data-menu="main">
+      Meny
+    </button>
+
+    <nav class="site-header__nav" id="main-menu" aria-label="Huvudmeny" data-js-target="menu">
+      <ul class="site-header__list">
+        <li class="site-header__item"><a class="site-header__link" href="index.html">Om mig</a></li>
+        <li class="site-header__item"><a class="site-header__link" href="kompetenser.html">Kompetenser</a></li>
+        <li class="site-header__item"><a class="site-header__link" href="projekt.html">Projekt</a></li>
+        <li class="site-header__item"><a class="site-header__link" href="utbildning.html">Utbildning och erfarenhet</a></li>
+        <li class="site-header__item"><a class="site-header__link" href="referenser.html">Referenser</a></li>
+        <li class="site-header__item"><a class="site-header__link site-header__link--current" href="kontakt.html" aria-current="page">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contact" id="main-content">
+    <h1 class="contact__title">Kontakt</h1>
+
+    <section class="contact__section" aria-labelledby="links-heading">
+      <h2 class="contact__subtitle" id="links-heading">Hitta mig här</h2>
+      <ul class="contact__list">
+        <li class="contact__item">
+          E-post: <a class="contact__link" href="mailto:sara.m@example.com">sara.m@example.com</a>
+        </li>
+        <li class="contact__item">
+          <a class="contact__link" href="https://www.linkedin.com/">Sara M på LinkedIn</a>
+        </li>
+        <li class="contact__item">
+          <a class="contact__link" href="https://github.com/">Sara M på GitHub</a>
+        </li>
+      </ul>
+
+      <!-- JS: när knappen används ska e-postadressen (data-email) kopieras till
+           urklipp och ett bekräftelsemeddelande visas i elementet med target "copy-status". -->
+      <button type="button" class="contact__action"
+              data-js-action="copy"
+              data-email="sara.m@example.com">
+        Kopiera e-postadressen
+      </button>
+      <p class="contact__status" data-js-target="copy-status" aria-live="polite"></p>
+    </section>
+
+    <section class="contact__section" aria-labelledby="form-heading">
+      <h2 class="contact__subtitle" id="form-heading">Skicka ett meddelande</h2>
+
+      <!-- JS: när formuläret skickas ska fälten kontrolleras (data-form) och
+           felmeddelanden visas i elementet med target "form-status". -->
+      <form class="contact-form" action="tack.php" method="post"
+            data-js-action="validate"
+            data-form="contact">
+
+        <div class="contact-form__field">
+          <label class="contact-form__label" for="name">Namn</label>
+          <input class="contact-form__input" type="text" id="name" name="name"
+                 autocomplete="name" required>
+        </div>
+
+        <div class="contact-form__field">
+          <label class="contact-form__label" for="email">E-postadress</label>
+          <input class="contact-form__input" type="email" id="email" name="email"
+                 autocomplete="email" required>
+        </div>
+
+        <div class="contact-form__field">
+          <label class="contact-form__label" for="source">Hur hittade du min portfolio?</label>
+          <select class="contact-form__input" id="source" name="source">
+            <option value="linkedin">LinkedIn</option>
+            <option value="sokmotor">Sökmotor</option>
+            <option value="rekommendation">Rekommendation</option>
+            <option value="annat">Annat</option>
+          </select>
+        </div>
+
+        <fieldset class="contact-form__group">
+          <legend class="contact-form__legend">Vad gäller ditt meddelande?</legend>
+          <div class="contact-form__option">
+            <input class="contact-form__radio" type="radio" id="type-job" name="type" value="Jobberbjudande" checked>
+            <label class="contact-form__label" for="type-job">Jobberbjudande</label>
+          </div>
+          <div class="contact-form__option">
+            <input class="contact-form__radio" type="radio" id="type-collab" name="type" value="Samarbete">
+            <label class="contact-form__label" for="type-collab">Samarbete</label>
+          </div>
+          <div class="contact-form__option">
+            <input class="contact-form__radio" type="radio" id="type-question" name="type" value="Fråga">
+            <label class="contact-form__label" for="type-question">Fråga</label>
+          </div>
+        </fieldset>
+
+        <div class="contact-form__field">
+          <label class="contact-form__label" for="message">Meddelande</label>
+          <textarea class="contact-form__input" id="message" name="message" rows="6" required></textarea>
+        </div>
+
+        <div class="contact-form__option">
+          <input class="contact-form__checkbox" type="checkbox" id="copy" name="copy" value="ja">
+          <label class="contact-form__label" for="copy">Skicka en kopia till mig själv</label>
+        </div>
+
+        <button class="contact-form__submit" type="submit">Skicka</button>
+        <p class="contact-form__status" data-js-target="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__text">© 2026 Sara M – Portfolio</p>
+  </footer>
+</body>
+</html>

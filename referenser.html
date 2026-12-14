@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Referenser – Sara M</title>
+  <meta name="description" content="Omdömen om Sara M från kollegor och handledare inom tandvården.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Hoppa till huvudinnehållet</a>
+
+  <header class="site-header">
+    <p class="site-header__logo">Sara M</p>
+
+    <!-- JS: när knappen används ska menyn (target "menu") visas eller döljas.
+         aria-expanded ska växla mellan "true" och "false". -->
+    <button type="button" class="site-header__toggle"
+            aria-controls="main-menu" aria-expanded="false"
+            data-js-action="toggle"
+            data-menu="main">
+      Meny
+    </button>
+
+    <nav class="site-header__nav" id="main-menu" aria-label="Huvudmeny" data-js-target="menu">
+      <ul class="site-header__list">
+        <li class="site-header__item"><a class="site-header__link" href="index.html">Om mig</a></li>
+        <li class="site-header__item"><a class="site-header__link" href="kompetenser.html">Kompetenser</a></li>
+        <li class="site-header__item"><a class="site-header__link" href="projekt.html">Projekt</a></li>
+        <li class="site-header__item"><a class="site-header__link" href="utbildning.html">Utbildning och erfarenhet</a></li>
+        <li class="site-header__item"><a class="site-header__link site-header__link--current" href="referenser.html" aria-current="page">Referenser</a></li>
+        <li class="site-header__item"><a class="site-header__link" href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="references" id="main-content">
+    <h1 class="references__title">Referenser</h1>
+    <p class="references__intro">Det här säger kollegor och handledare om att arbeta med mig.</p>
+
+    <figure class="reference-card reference-card--featured">
+      <blockquote class="reference-card__quote">
+        <p>Sara är lugn och trygg i mötet med barn. Hon får även de mest nervösa patienterna att slappna av.</p>
+      </blockquote>
+      <figcaption class="reference-card__author">
+        <span class="reference-card__name">Anna Eklund</span>,
+        <span class="reference-card__role">tandsköterska, Folktandvården</span>
+      </figcaption>
+    </figure>
+
+    <figure class="reference-card">
+      <blockquote class="reference-card__quote">
+        <p>En noggrann och kunnig kollega som alltid är beredd att hjälpa andra och dela med sig av sin kunskap.</p>
+      </blockquote>
+      <figcaption class="reference-card__author">
+        <span class="reference-card__name">Johan Berglund</span>,
+        <span class="reference-card__role">överläkare, Folktandvården</span>
+      </figcaption>
+    </figure>
+
+    <figure class="reference-card">
+      <blockquote class="reference-card__quote">
+        <p>Saras examensarbete höll mycket hög kvalitet, och hon visade ett stort driv under hela arbetet.</p>
+      </blockquote>
+      <figcaption class="reference-card__author">
+        <span class="reference-card__name">Maria Holm</span>,
+        <span class="reference-card__role">handledare, Karolinska Institutet</span>
+      </figcaption>
+    </figure>
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__text">© 2026 Sara M – Portfolio</p>
+  </footer>
+</body>
+</html>
