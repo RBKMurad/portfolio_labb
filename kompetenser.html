@@ -11,80 +11,83 @@
 <body>
   <a class="skip-link" href="#main-content">Hoppa till huvudinnehållet</a>
 
-  <header class="site-header">
-    <p class="site-header__logo">Sara M</p>
+  <header class="top-bar">
+    <p class="top-bar__brand">Sara M</p>
 
-    <!-- JS: när knappen används ska menyn (target "menu") visas eller döljas.
-         aria-expanded ska växla mellan "true" och "false". -->
-    <button type="button" class="site-header__toggle"
-            aria-controls="main-menu" aria-expanded="false"
-            data-js-action="toggle"
+    <!-- JS: när knappen används ska funktionen toggleMenu() i script.js köras.
+         Den visar eller döljer menyn (target "menu") och växlar
+         aria-expanded mellan "true" och "false". -->
+    <button type="button" class="top-bar__toggle"
+            aria-controls="main-menu" aria-expanded="true"
+            data-js-action="toggle-menu"
             data-menu="main">
       Meny
     </button>
 
-    <nav class="site-header__nav" id="main-menu" aria-label="Huvudmeny" data-js-target="menu">
-      <ul class="site-header__list">
-        <li class="site-header__item"><a class="site-header__link" href="index.html">Om mig</a></li>
-        <li class="site-header__item"><a class="site-header__link site-header__link--current" href="kompetenser.html" aria-current="page">Kompetenser</a></li>
-        <li class="site-header__item"><a class="site-header__link" href="projekt.html">Projekt</a></li>
-        <li class="site-header__item"><a class="site-header__link" href="utbildning.html">Utbildning och erfarenhet</a></li>
-        <li class="site-header__item"><a class="site-header__link" href="referenser.html">Referenser</a></li>
-        <li class="site-header__item"><a class="site-header__link" href="kontakt.html">Kontakt</a></li>
+    <nav class="main-menu" id="main-menu" aria-label="Huvudmeny" data-js-target="menu">
+      <ul class="main-menu__links">
+        <li class="main-menu__entry"><a class="main-menu__link" href="index.html">Om mig</a></li>
+        <li class="main-menu__entry"><a class="main-menu__link main-menu__link--current" href="kompetenser.html" aria-current="page">Kompetenser</a></li>
+        <li class="main-menu__entry"><a class="main-menu__link" href="projekt.html">Projekt</a></li>
+        <li class="main-menu__entry"><a class="main-menu__link" href="utbildning.html">Utbildning och erfarenhet</a></li>
+        <li class="main-menu__entry"><a class="main-menu__link" href="referenser.html">Referenser</a></li>
+        <li class="main-menu__entry"><a class="main-menu__link" href="kontakt.html">Kontakt</a></li>
       </ul>
     </nav>
   </header>
 
-  <main class="skills" id="main-content">
-    <h1 class="skills__title">Kompetenser</h1>
-    <p class="skills__intro">Här är en översikt över det jag kan och hur van jag är vid det.</p>
+  <main class="content-area" id="main-content">
+    <div class="page-heading">
+      <h1 class="page-heading__title">Kompetenser</h1>
+      <p class="page-heading__lead">Här är en översikt över det jag kan och hur van jag är vid det.</p>
+    </div>
 
-    <table class="skills__table">
-      <caption class="skills__caption">Sara Ms kompetenser inom tandvård</caption>
-      <thead class="skills__head">
-        <tr class="skills__row">
-          <th class="skills__heading" scope="col">Kompetens</th>
-          <th class="skills__heading" scope="col">Nivå</th>
-          <th class="skills__heading" scope="col">Beskrivning</th>
+    <table class="skill-table">
+      <caption class="skill-table__title">Sara Ms kompetenser inom tandvård</caption>
+      <thead>
+        <tr>
+          <th class="skill-table__column-label" scope="col">Kompetens</th>
+          <th class="skill-table__column-label" scope="col">Nivå</th>
+          <th class="skill-table__column-label" scope="col">Beskrivning</th>
         </tr>
       </thead>
-      <tbody class="skills__body">
-        <tr class="skills__row">
-          <th class="skills__name" scope="row">Allmäntandvård</th>
-          <td class="skills__level">Avancerad</td>
-          <td class="skills__description">Undersökning, fyllningar och förebyggande vård.</td>
+      <tbody>
+        <tr class="skill-table__entry">
+          <th class="skill-table__skill" scope="row">Allmäntandvård</th>
+          <td class="skill-table__level">Avancerad</td>
+          <td class="skill-table__description">Undersökning, fyllningar och förebyggande vård.</td>
         </tr>
-        <tr class="skills__row">
-          <th class="skills__name" scope="row">Barntandvård</th>
-          <td class="skills__level">Avancerad</td>
-          <td class="skills__description">Trygg behandling och information för barn och unga.</td>
+        <tr class="skill-table__entry">
+          <th class="skill-table__skill" scope="row">Barntandvård</th>
+          <td class="skill-table__level">Avancerad</td>
+          <td class="skill-table__description">Trygg behandling och information för barn och unga.</td>
         </tr>
-        <tr class="skills__row">
-          <th class="skills__name" scope="row">Röntgen och diagnostik</th>
-          <td class="skills__level">God</td>
-          <td class="skills__description">Tolkning av röntgenbilder och diagnostik.</td>
+        <tr class="skill-table__entry">
+          <th class="skill-table__skill" scope="row">Röntgen och diagnostik</th>
+          <td class="skill-table__level">God</td>
+          <td class="skill-table__description">Tolkning av röntgenbilder och diagnostik.</td>
         </tr>
-        <tr class="skills__row">
-          <th class="skills__name" scope="row">Endodonti</th>
-          <td class="skills__level">God</td>
-          <td class="skills__description">Rotbehandlingar och smärtlindring.</td>
+        <tr class="skill-table__entry">
+          <th class="skill-table__skill" scope="row">Endodonti</th>
+          <td class="skill-table__level">God</td>
+          <td class="skill-table__description">Rotbehandlingar och smärtlindring.</td>
         </tr>
-        <tr class="skills__row">
-          <th class="skills__name" scope="row">Patientbemötande</th>
-          <td class="skills__level">Avancerad</td>
-          <td class="skills__description">Lyhördhet och tydlig kommunikation med patienter.</td>
+        <tr class="skill-table__entry">
+          <th class="skill-table__skill" scope="row">Patientbemötande</th>
+          <td class="skill-table__level">Avancerad</td>
+          <td class="skill-table__description">Lyhördhet och tydlig kommunikation med patienter.</td>
         </tr>
-        <tr class="skills__row">
-          <th class="skills__name" scope="row">Journalsystem</th>
-          <td class="skills__level">God</td>
-          <td class="skills__description">Dokumentation och journalföring i digitala system.</td>
+        <tr class="skill-table__entry">
+          <th class="skill-table__skill" scope="row">Journalsystem</th>
+          <td class="skill-table__level">God</td>
+          <td class="skill-table__description">Dokumentation och journalföring i digitala system.</td>
         </tr>
       </tbody>
     </table>
   </main>
 
-  <footer class="site-footer">
-    <p class="site-footer__text">© 2026 Sara M – Portfolio</p>
+  <footer class="copyright-notice">
+    <p class="copyright-notice__text">© 2026 Sara M – Portfolio</p>
   </footer>
 </body>
 </html>

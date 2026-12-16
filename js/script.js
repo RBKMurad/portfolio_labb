@@ -72,10 +72,10 @@ function validateForm(form, event) {
 
 // Koppling: varje ACTION pekar på en funktion
 const actions = {
-  toggle: toggleMenu,
-  expand: expandProject,
-  copy: copyEmail,
-  validate: validateForm
+  "toggle-menu": toggleMenu,
+  "expand-project": expandProject,
+  "copy-email": copyEmail,
+  "validate-form": validateForm
 };
 
 // Klick: kör funktionen för närmaste data-js-action
@@ -98,7 +98,7 @@ document.addEventListener("submit", function (event) {
 document.querySelectorAll('[data-js-target="project-details"]').forEach(function (details) {
   details.hidden = true;
   const button = document.querySelector(
-    '[data-js-action="expand"][data-project="' + details.dataset.project + '"]'
+    '[data-js-action="expand-project"][data-project="' + details.dataset.project + '"]'
   );
   if (button) button.setAttribute("aria-expanded", "false");
 });

@@ -11,40 +11,43 @@
 <body>
   <a class="skip-link" href="#main-content">Hoppa till huvudinnehållet</a>
 
-  <header class="site-header">
-    <p class="site-header__logo">Sara M</p>
+  <header class="top-bar">
+    <p class="top-bar__brand">Sara M</p>
 
-    <!-- JS: när knappen används ska menyn (target "menu") visas eller döljas.
-         aria-expanded ska växla mellan "true" och "false". -->
-    <button type="button" class="site-header__toggle"
-            aria-controls="main-menu" aria-expanded="false"
-            data-js-action="toggle"
+    <!-- JS: när knappen används ska funktionen toggleMenu() i script.js köras.
+         Den visar eller döljer menyn (target "menu") och växlar
+         aria-expanded mellan "true" och "false". -->
+    <button type="button" class="top-bar__toggle"
+            aria-controls="main-menu" aria-expanded="true"
+            data-js-action="toggle-menu"
             data-menu="main">
       Meny
     </button>
 
-    <nav class="site-header__nav" id="main-menu" aria-label="Huvudmeny" data-js-target="menu">
-      <ul class="site-header__list">
-        <li class="site-header__item"><a class="site-header__link" href="index.html">Om mig</a></li>
-        <li class="site-header__item"><a class="site-header__link" href="kompetenser.html">Kompetenser</a></li>
-        <li class="site-header__item"><a class="site-header__link" href="projekt.html">Projekt</a></li>
-        <li class="site-header__item"><a class="site-header__link site-header__link--current" href="utbildning.html" aria-current="page">Utbildning och erfarenhet</a></li>
-        <li class="site-header__item"><a class="site-header__link" href="referenser.html">Referenser</a></li>
-        <li class="site-header__item"><a class="site-header__link" href="kontakt.html">Kontakt</a></li>
+    <nav class="main-menu" id="main-menu" aria-label="Huvudmeny" data-js-target="menu">
+      <ul class="main-menu__links">
+        <li class="main-menu__entry"><a class="main-menu__link" href="index.html">Om mig</a></li>
+        <li class="main-menu__entry"><a class="main-menu__link" href="kompetenser.html">Kompetenser</a></li>
+        <li class="main-menu__entry"><a class="main-menu__link" href="projekt.html">Projekt</a></li>
+        <li class="main-menu__entry"><a class="main-menu__link main-menu__link--current" href="utbildning.html" aria-current="page">Utbildning och erfarenhet</a></li>
+        <li class="main-menu__entry"><a class="main-menu__link" href="referenser.html">Referenser</a></li>
+        <li class="main-menu__entry"><a class="main-menu__link" href="kontakt.html">Kontakt</a></li>
       </ul>
     </nav>
   </header>
 
-  <main class="education" id="main-content">
-    <h1 class="education__title">Utbildning och erfarenhet</h1>
+  <main class="content-area" id="main-content">
+    <div class="page-heading">
+      <h1 class="page-heading__title">Utbildning och erfarenhet</h1>
+    </div>
 
-    <section class="education__section" aria-labelledby="education-heading">
-      <h2 class="education__subtitle" id="education-heading">Utbildning</h2>
-      <ul class="education__list">
-        <li class="education__item">
-          <h3 class="education__role">Tandläkarprogrammet</h3>
-          <p class="education__place">Karolinska Institutet</p>
-          <p class="education__period">
+    <section class="content-section" aria-labelledby="education-heading">
+      <h2 class="content-section__title" id="education-heading">Utbildning</h2>
+      <ul class="timeline">
+        <li class="timeline__entry">
+          <h3 class="timeline__role">Tandläkarprogrammet</h3>
+          <p class="timeline__place">Karolinska Institutet</p>
+          <p class="timeline__period">
             <time datetime="2016-08">2016</time> –
             <time datetime="2021-06">2021</time>
           </p>
@@ -52,32 +55,32 @@
       </ul>
     </section>
 
-    <section class="education__section" aria-labelledby="experience-heading">
-      <h2 class="education__subtitle" id="experience-heading">Erfarenhet</h2>
-      <ul class="education__list">
-        <li class="education__item education__item--current">
-          <h3 class="education__role">Tandläkare</h3>
-          <p class="education__place">Folktandvården</p>
-          <p class="education__period">
+    <section class="content-section" aria-labelledby="experience-heading">
+      <h2 class="content-section__title" id="experience-heading">Erfarenhet</h2>
+      <ul class="timeline">
+        <li class="timeline__entry timeline__entry--current">
+          <h3 class="timeline__role">Tandläkare</h3>
+          <p class="timeline__place">Folktandvården</p>
+          <p class="timeline__period">
             <time datetime="2022-09">2022</time> – nu
           </p>
-          <p class="education__text">Arbetar med undersökningar, behandlingar och förebyggande vård, med fokus på barn och unga.</p>
+          <p class="timeline__text">Arbetar med undersökningar, behandlingar och förebyggande vård, med fokus på barn och unga.</p>
         </li>
-        <li class="education__item">
-          <h3 class="education__role">AT-tjänstgöring</h3>
-          <p class="education__place">Folktandvården</p>
-          <p class="education__period">
+        <li class="timeline__entry">
+          <h3 class="timeline__role">AT-tjänstgöring</h3>
+          <p class="timeline__place">Folktandvården</p>
+          <p class="timeline__period">
             <time datetime="2021-09">2021</time> –
             <time datetime="2022-08">2022</time>
           </p>
-          <p class="education__text">Introduktion till yrket med handledning på en allmäntandvårdsklinik.</p>
+          <p class="timeline__text">Introduktion till yrket med handledning på en allmäntandvårdsklinik.</p>
         </li>
       </ul>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <p class="site-footer__text">© 2026 Sara M – Portfolio</p>
+  <footer class="copyright-notice">
+    <p class="copyright-notice__text">© 2026 Sara M – Portfolio</p>
   </footer>
 </body>
 </html>

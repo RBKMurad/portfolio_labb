@@ -11,67 +11,70 @@
 <body>
   <a class="skip-link" href="#main-content">Hoppa till huvudinnehållet</a>
 
-  <header class="site-header">
-    <p class="site-header__logo">Sara M</p>
+  <header class="top-bar">
+    <p class="top-bar__brand">Sara M</p>
 
-    <!-- JS: när knappen används ska menyn (target "menu") visas eller döljas.
-         aria-expanded ska växla mellan "true" och "false". -->
-    <button type="button" class="site-header__toggle"
-            aria-controls="main-menu" aria-expanded="false"
-            data-js-action="toggle"
+    <!-- JS: när knappen används ska funktionen toggleMenu() i script.js köras.
+         Den visar eller döljer menyn (target "menu") och växlar
+         aria-expanded mellan "true" och "false". -->
+    <button type="button" class="top-bar__toggle"
+            aria-controls="main-menu" aria-expanded="true"
+            data-js-action="toggle-menu"
             data-menu="main">
       Meny
     </button>
 
-    <nav class="site-header__nav" id="main-menu" aria-label="Huvudmeny" data-js-target="menu">
-      <ul class="site-header__list">
-        <li class="site-header__item"><a class="site-header__link" href="index.html">Om mig</a></li>
-        <li class="site-header__item"><a class="site-header__link" href="kompetenser.html">Kompetenser</a></li>
-        <li class="site-header__item"><a class="site-header__link" href="projekt.html">Projekt</a></li>
-        <li class="site-header__item"><a class="site-header__link" href="utbildning.html">Utbildning och erfarenhet</a></li>
-        <li class="site-header__item"><a class="site-header__link site-header__link--current" href="referenser.html" aria-current="page">Referenser</a></li>
-        <li class="site-header__item"><a class="site-header__link" href="kontakt.html">Kontakt</a></li>
+    <nav class="main-menu" id="main-menu" aria-label="Huvudmeny" data-js-target="menu">
+      <ul class="main-menu__links">
+        <li class="main-menu__entry"><a class="main-menu__link" href="index.html">Om mig</a></li>
+        <li class="main-menu__entry"><a class="main-menu__link" href="kompetenser.html">Kompetenser</a></li>
+        <li class="main-menu__entry"><a class="main-menu__link" href="projekt.html">Projekt</a></li>
+        <li class="main-menu__entry"><a class="main-menu__link" href="utbildning.html">Utbildning och erfarenhet</a></li>
+        <li class="main-menu__entry"><a class="main-menu__link main-menu__link--current" href="referenser.html" aria-current="page">Referenser</a></li>
+        <li class="main-menu__entry"><a class="main-menu__link" href="kontakt.html">Kontakt</a></li>
       </ul>
     </nav>
   </header>
 
-  <main class="references" id="main-content">
-    <h1 class="references__title">Referenser</h1>
-    <p class="references__intro">Det här säger kollegor och handledare om att arbeta med mig.</p>
+  <main class="content-area" id="main-content">
+    <div class="page-heading">
+      <h1 class="page-heading__title">Referenser</h1>
+      <p class="page-heading__lead">Det här säger kollegor och handledare om att arbeta med mig.</p>
+    </div>
 
-    <figure class="reference-card reference-card--featured">
-      <blockquote class="reference-card__quote">
-        <p>Sara är lugn och trygg i mötet med barn. Hon får även de mest nervösa patienterna att slappna av.</p>
+    <figure class="testimonial testimonial--featured">
+      <blockquote class="testimonial__quote">
+        <p class="testimonial__text">Sara är lugn och trygg i mötet med barn. Hon får även de mest nervösa patienterna att slappna av.</p>
       </blockquote>
-      <figcaption class="reference-card__author">
-        <span class="reference-card__name">Anna Eklund</span>,
-        <span class="reference-card__role">tandsköterska, Folktandvården</span>
+      <figcaption class="testimonial__author">
+        <span class="testimonial__name">Anna Eklund</span>,
+        <span class="testimonial__role">tandsköterska, Folktandvården</span>
       </figcaption>
     </figure>
 
-    <figure class="reference-card">
-      <blockquote class="reference-card__quote">
-        <p>En noggrann och kunnig kollega som alltid är beredd att hjälpa andra och dela med sig av sin kunskap.</p>
+    <figure class="testimonial">
+      <blockquote class="testimonial__quote">
+        <p class="testimonial__text">En noggrann och kunnig kollega som alltid är beredd att hjälpa andra och dela med sig av sin kunskap.</p>
       </blockquote>
-      <figcaption class="reference-card__author">
-        <span class="reference-card__name">Johan Berglund</span>,
-        <span class="reference-card__role">överläkare, Folktandvården</span>
+      <figcaption class="testimonial__author">
+        <span class="testimonial__name">Johan Berglund</span>,
+        <span class="testimonial__role">överläkare, Folktandvården</span>
       </figcaption>
     </figure>
 
-    <figure class="reference-card">
-      <blockquote class="reference-card__quote">
-        <p>Saras examensarbete höll mycket hög kvalitet, och hon visade ett stort driv under hela arbetet.</p>
+    <figure class="testimonial">
+      <blockquote class="testimonial__quote">
+        <p class="testimonial__text">Saras examensarbete höll mycket hög kvalitet, och hon visade ett stort driv under hela arbetet.</p>
       </blockquote>
-      <figcaption class="reference-card__author">
-        <span class="reference-card__name">Maria Holm</span>,
-        <span class="reference-card__role">handledare, Karolinska Institutet</span>
+      <figcaption class="testimonial__author">
+        <span class="testimonial__name">Maria Holm</span>,
+        <span class="testimonial__role">handledare, Karolinska Institutet</span>
       </figcaption>
     </figure>
   </main>
 
-  <footer class="site-footer">
-    <p class="site-footer__text">© 2026 Sara M – Portfolio</p>
+  <footer class="copyright-notice">
+    <p class="copyright-notice__text">© 2026 Sara M – Portfolio</p>
   </footer>
 </body>
 </html>

@@ -11,81 +11,88 @@
 <body>
   <a class="skip-link" href="#main-content">Hoppa till huvudinnehållet</a>
 
-  <header class="site-header">
-    <p class="site-header__logo">Sara M</p>
+  <header class="top-bar">
+    <p class="top-bar__brand">Sara M</p>
 
-    <!-- JS: när knappen används ska menyn (target "menu") visas eller döljas.
-         aria-expanded ska växla mellan "true" och "false". -->
-    <button type="button" class="site-header__toggle"
-            aria-controls="main-menu" aria-expanded="false"
-            data-js-action="toggle"
+    <!-- JS: när knappen används ska funktionen toggleMenu() i script.js köras.
+         Den visar eller döljer menyn (target "menu") och växlar
+         aria-expanded mellan "true" och "false". -->
+    <button type="button" class="top-bar__toggle"
+            aria-controls="main-menu" aria-expanded="true"
+            data-js-action="toggle-menu"
             data-menu="main">
       Meny
     </button>
 
-    <nav class="site-header__nav" id="main-menu" aria-label="Huvudmeny" data-js-target="menu">
-      <ul class="site-header__list">
-        <li class="site-header__item"><a class="site-header__link" href="index.html">Om mig</a></li>
-        <li class="site-header__item"><a class="site-header__link" href="kompetenser.html">Kompetenser</a></li>
-        <li class="site-header__item"><a class="site-header__link" href="projekt.html">Projekt</a></li>
-        <li class="site-header__item"><a class="site-header__link" href="utbildning.html">Utbildning och erfarenhet</a></li>
-        <li class="site-header__item"><a class="site-header__link" href="referenser.html">Referenser</a></li>
-        <li class="site-header__item"><a class="site-header__link site-header__link--current" href="kontakt.html" aria-current="page">Kontakt</a></li>
+    <nav class="main-menu" id="main-menu" aria-label="Huvudmeny" data-js-target="menu">
+      <ul class="main-menu__links">
+        <li class="main-menu__entry"><a class="main-menu__link" href="index.html">Om mig</a></li>
+        <li class="main-menu__entry"><a class="main-menu__link" href="kompetenser.html">Kompetenser</a></li>
+        <li class="main-menu__entry"><a class="main-menu__link" href="projekt.html">Projekt</a></li>
+        <li class="main-menu__entry"><a class="main-menu__link" href="utbildning.html">Utbildning och erfarenhet</a></li>
+        <li class="main-menu__entry"><a class="main-menu__link" href="referenser.html">Referenser</a></li>
+        <li class="main-menu__entry"><a class="main-menu__link main-menu__link--current" href="kontakt.html" aria-current="page">Kontakt</a></li>
       </ul>
     </nav>
   </header>
 
-  <main class="contact" id="main-content">
-    <h1 class="contact__title">Kontakt</h1>
+  <main class="content-area" id="main-content">
+    <div class="page-heading">
+      <h1 class="page-heading__title">Kontakt</h1>
+    </div>
 
-    <section class="contact__section" aria-labelledby="links-heading">
-      <h2 class="contact__subtitle" id="links-heading">Hitta mig här</h2>
-      <ul class="contact__list">
-        <li class="contact__item">
-          E-post: <a class="contact__link" href="mailto:sara.m@example.com">sara.m@example.com</a>
+    <section class="content-section" aria-labelledby="links-heading">
+      <h2 class="content-section__title" id="links-heading">Hitta mig här</h2>
+      <ul class="contact-links">
+        <li class="contact-links__entry">
+          E-post: <a class="contact-links__link" href="mailto:sara.m@example.com">sara.m@example.com</a>
         </li>
-        <li class="contact__item">
-          <a class="contact__link" href="https://www.linkedin.com/">Sara M på LinkedIn</a>
+        <li class="contact-links__entry">
+          <a class="contact-links__link" href="https://www.linkedin.com/">Sara M på LinkedIn</a>
         </li>
-        <li class="contact__item">
-          <a class="contact__link" href="https://github.com/">Sara M på GitHub</a>
+        <li class="contact-links__entry">
+          <a class="contact-links__link" href="https://github.com/">Sara M på GitHub</a>
         </li>
       </ul>
 
-      <!-- JS: när knappen används ska e-postadressen (data-email) kopieras till
-           urklipp och ett bekräftelsemeddelande visas i elementet med target "copy-status". -->
-      <button type="button" class="contact__action"
-              data-js-action="copy"
-              data-email="sara.m@example.com">
-        Kopiera e-postadressen
-      </button>
-      <p class="contact__status" data-js-target="copy-status" aria-live="polite"></p>
+      <div class="copy-email">
+        <!-- JS: när knappen används ska funktionen copyEmail() i script.js köras.
+             Den kopierar e-postadressen (data-email) till urklipp och visar ett
+             bekräftelsemeddelande i elementet med target "copy-status". -->
+        <button type="button" class="copy-email__action"
+                data-js-action="copy-email"
+                data-email="sara.m@example.com">
+          Kopiera e-postadressen
+        </button>
+        <p class="copy-email__message" data-js-target="copy-status" aria-live="polite"></p>
+      </div>
     </section>
 
-    <section class="contact__section" aria-labelledby="form-heading">
-      <h2 class="contact__subtitle" id="form-heading">Skicka ett meddelande</h2>
+    <section class="content-section" aria-labelledby="form-heading">
+      <h2 class="content-section__title" id="form-heading">Skicka ett meddelande</h2>
 
-      <!-- JS: när formuläret skickas ska fälten kontrolleras (data-form) och
-           felmeddelanden visas i elementet med target "form-status". -->
+      <!-- JS: när formuläret skickas ska funktionen validateForm() i script.js köras.
+           Den kontrollerar fälten (data-form) och visar felmeddelanden i
+           elementet med target "form-status". -->
       <form class="contact-form" action="tack.php" method="post"
-            data-js-action="validate"
+            data-js-action="validate-form"
             data-form="contact">
 
         <div class="contact-form__field">
           <label class="contact-form__label" for="name">Namn</label>
-          <input class="contact-form__input" type="text" id="name" name="name"
+          <input class="contact-form__control" type="text" id="name" name="name"
                  autocomplete="name" required>
         </div>
 
         <div class="contact-form__field">
           <label class="contact-form__label" for="email">E-postadress</label>
-          <input class="contact-form__input" type="email" id="email" name="email"
+          <input class="contact-form__control" type="email" id="email" name="email"
                  autocomplete="email" required>
         </div>
 
         <div class="contact-form__field">
           <label class="contact-form__label" for="source">Hur hittade du min portfolio?</label>
-          <select class="contact-form__input" id="source" name="source">
+          <select class="contact-form__control" id="source" name="source">
             <option value="linkedin">LinkedIn</option>
             <option value="sokmotor">Sökmotor</option>
             <option value="rekommendation">Rekommendation</option>
@@ -93,17 +100,17 @@
           </select>
         </div>
 
-        <fieldset class="contact-form__group">
-          <legend class="contact-form__legend">Vad gäller ditt meddelande?</legend>
-          <div class="contact-form__option">
+        <fieldset class="contact-form__choices">
+          <legend class="contact-form__choices-title">Vad gäller ditt meddelande?</legend>
+          <div class="contact-form__choice">
             <input class="contact-form__radio" type="radio" id="type-job" name="type" value="Jobberbjudande" checked>
             <label class="contact-form__label" for="type-job">Jobberbjudande</label>
           </div>
-          <div class="contact-form__option">
+          <div class="contact-form__choice">
             <input class="contact-form__radio" type="radio" id="type-collab" name="type" value="Samarbete">
             <label class="contact-form__label" for="type-collab">Samarbete</label>
           </div>
-          <div class="contact-form__option">
+          <div class="contact-form__choice">
             <input class="contact-form__radio" type="radio" id="type-question" name="type" value="Fråga">
             <label class="contact-form__label" for="type-question">Fråga</label>
           </div>
@@ -111,22 +118,22 @@
 
         <div class="contact-form__field">
           <label class="contact-form__label" for="message">Meddelande</label>
-          <textarea class="contact-form__input" id="message" name="message" rows="6" required></textarea>
+          <textarea class="contact-form__control" id="message" name="message" rows="6" required></textarea>
         </div>
 
-        <div class="contact-form__option">
+        <div class="contact-form__choice">
           <input class="contact-form__checkbox" type="checkbox" id="copy" name="copy" value="ja">
           <label class="contact-form__label" for="copy">Skicka en kopia till mig själv</label>
         </div>
 
         <button class="contact-form__submit" type="submit">Skicka</button>
-        <p class="contact-form__status" data-js-target="form-status" aria-live="polite"></p>
+        <p class="contact-form__feedback" data-js-target="form-status" aria-live="polite"></p>
       </form>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <p class="site-footer__text">© 2026 Sara M – Portfolio</p>
+  <footer class="copyright-notice">
+    <p class="copyright-notice__text">© 2026 Sara M – Portfolio</p>
   </footer>
 </body>
 </html>
