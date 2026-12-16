@@ -1,54 +1,145 @@
-/* Menyn: större tryckytor så att länkarna inte ligger för tätt */
-.site-header__link {
-  display: inline-block;
-  padding: 12px 16px;
-}
-
-.site-header__item {
-  margin-bottom: 8px;
-}
-
-.site-header__toggle {
-  padding: 12px 16px;
-  min-height: 44px;
-}
-
-/* Hoppa-länken */
+/* Hoppa-länk */
 .skip-link {
   display: inline-block;
   padding: 12px 16px;
 }
 
-/* Knappar */
-.project-card__action,
-.contact__action,
-.contact-form__submit {
+/* Toppfält */
+.top-bar { }
+.top-bar__brand { }
+.top-bar__menu-button {
+  padding: 12px 16px;
+  min-height: 44px;
+}
+
+/* Huvudmeny */
+.main-menu { }
+.main-menu__links { }
+.main-menu__entry {
+  margin-bottom: 8px;
+}
+.main-menu__link {
+  display: inline-block;
+  padding: 12px 16px;
+}
+.main-menu__link--current { }
+
+/* Innehållsyta */
+.content-area { }
+
+/* Sidrubrik */
+.page-heading { }
+.page-heading__title { }
+.page-heading__lead { }
+
+/* Innehållsavsnitt */
+.content-section { }
+.content-section__title { }
+.content-section__text { }
+
+/* Porträtt */
+.portrait { }
+.portrait__image { }
+.portrait__caption { }
+
+/* Kompetenstabell */
+.skill-table { }
+.skill-table__title { }
+.skill-table__column-label { }
+.skill-table__entry { }
+.skill-table__skill { }
+.skill-table__level { }
+.skill-table__description { }
+
+/* Projektkort */
+.project-card { }
+.project-card--featured { }
+.project-card__title { }
+.project-card__summary { }
+.project-card__more-button {
   padding: 12px 16px;
   min-height: 44px;
   margin-top: 8px;
 }
+.project-card__details { }
+.project-card__facts { }
+.project-card__fact { }
 
-/* Länkar i texten */
-.contact__link,
-.thanks__link {
+/* Tidslinje */
+.timeline { }
+.timeline__entry { }
+.timeline__entry--current { }
+.timeline__role { }
+.timeline__place { }
+.timeline__period { }
+.timeline__text { }
+
+/* Omdöme */
+.testimonial { }
+.testimonial--featured { }
+.testimonial__quote { }
+.testimonial__text { }
+.testimonial__author { }
+.testimonial__name { }
+.testimonial__role { }
+
+/* Kontaktlänkar */
+.contact-links { }
+.contact-links__entry { }
+.contact-links__link {
   display: inline-block;
   padding: 8px 4px;
 }
 
-/* Formulärfält, radioknappar och kryssruta */
-.contact-form__field,
-.contact-form__option {
+/* Kopiera e-post */
+.copy-email { }
+.copy-email__button {
+  padding: 12px 16px;
+  min-height: 44px;
+  margin-top: 8px;
+}
+.copy-email__message { }
+
+/* Kontaktformulär */
+.contact-form { }
+.contact-form__field {
   margin-bottom: 16px;
 }
-
-.contact-form__input {
+.contact-form__label { }
+.contact-form__control {
   min-height: 44px;
   padding: 8px;
 }
-
-.contact-form__radio,
+.contact-form__choices { }
+.contact-form__choices-title { }
+.contact-form__choice {
+  margin-bottom: 16px;
+}
+.contact-form__radio {
+  width: 24px;
+  height: 24px;
+  margin-right: 8px;
+}
 .contact-form__checkbox {
   width: 24px;
   height: 24px;
   margin-right: 8px;
 }
+.contact-form__send-button {
+  padding: 12px 16px;
+  min-height: 44px;
+  margin-top: 8px;
+}
+.contact-form__feedback { }
+
+/* Tacksvar (tack.php) */
+.thank-you { }
+.thank-you__message { }
+.thank-you__link {
+  display: inline-block;
+  padding: 8px 4px;
+}
+
+/* Copyrightrad */
+.copyright-notice { }
+.copyright-notice__text { }
